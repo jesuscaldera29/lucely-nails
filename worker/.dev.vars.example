@@ -1,0 +1,10 @@
+# Copia este archivo como `.dev.vars` para desarrollo local con `wrangler dev`
+# NUNCA subas `.dev.vars` a GitHub
+
+JWT_SECRET="cambia-esto-por-una-clave-larga-y-aleatoria-en-produccion"
+ADMIN_PASSWORD="lucely-admin-dev-2026"
+TURNSTILE_SITE_KEY="1x00000000000000000000AA"
+TURNSTILE_SECRET_KEY="1x0000000000000000000000000000000AA"
+VAPID_PUBLIC_KEY=""
+VAPID_PRIVATE_KEY=""
+VAPID_SUBJECT="mailto:hola@lucelynails.com"

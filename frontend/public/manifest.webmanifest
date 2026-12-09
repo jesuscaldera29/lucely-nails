@@ -1,0 +1,20 @@
+{
+  "name": "Lucely Nails — Uñas siempre bellas",
+  "short_name": "Lucely Nails",
+  "description": "Reserva tus citas de manicura, pedicura spa y nail art en Lucely Nails. Acumula visitas en Club Lucely.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F2E8",
+  "theme_color": "#C5A059",
+  "lang": "es",
+  "categories": ["beauty", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

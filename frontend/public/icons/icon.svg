@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#F8F2E8" />
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#C5A059" stroke-width="6" />
+  <circle cx="256" cy="256" r="168" fill="#E7C9C7" fill-opacity="0.35" />
+  <text
+    x="256"
+    y="286"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="164"
+    font-weight="600"
+    letter-spacing="-6"
+    fill="#292321"
+  >
+    LN
+  </text>
+  <circle cx="256" cy="364" r="7" fill="#C5A059" />
+</svg>

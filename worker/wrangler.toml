@@ -1,0 +1,28 @@
+name = "lucely-nails-api"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Variables públicas no sensibles (los secretos van con `wrangler secret put` o en `.dev.vars`)
+[vars]
+ALLOWED_ORIGIN = "*"
+SALON_NAME = "Lucely Nails"
+LOYALTY_POINTS_PER_VISIT = "10"
+LOYALTY_REWARD_THRESHOLD = "50"
+
+# Cloudflare D1 Database
+# Crear con: npx wrangler d1 create lucely-nails-db
+[[d1_databases]]
+binding = "DB"
+database_name = "lucely-nails-db"
+database_id = "9a06c2d4-4c3f-4c58-b7ea-c8b26d46d937"
+
+# Cloudflare R2 Bucket para fotografías de servicios y galería
+# Crear con: npx wrangler r2 bucket create lucely-nails-media
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "lucely-nails-media"
+
+# Cron Trigger diario para recordatorios automáticos de citas (9:00 AM UTC / ajustar según zona horaria)
+[triggers]
+crons = ["0 14 * * *"]

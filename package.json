@@ -1,0 +1,15 @@
+{
+  "name": "lucely-nails",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lucely Nails — Uñas siempre bellas. Sistema de reservas, fidelización y administración en Cloudflare.",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:worker": "npm --prefix worker run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "deploy:worker": "npm --prefix worker run deploy",
+    "deploy:pages": "npm --prefix frontend run build && npx wrangler pages deploy frontend/dist --project-name=lucely-nails",
+    "db:init:local": "npm --prefix worker run db:init:local",
+    "db:init:remote": "npm --prefix worker run db:init:remote"
+  }
+}
